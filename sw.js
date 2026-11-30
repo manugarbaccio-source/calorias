@@ -1,6 +1,6 @@
 // Service worker: cachea el "cascarón" de la app para que abra sin conexión.
-const CACHE = "calorias-v29";
-const ARCHIVOS = ["./", "index.html", "styles.css?v=29", "app.js?v=29", "foods.js?v=29", "menu-trabajo.js?v=29", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "calorias-v30";
+const ARCHIVOS = ["./", "index.html", "styles.css?v=30", "app.js?v=30", "foods.js?v=30", "menu-trabajo.js?v=30", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));
