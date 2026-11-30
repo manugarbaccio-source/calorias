@@ -123,6 +123,8 @@ const BASE_ALIMENTOS = [
   { n: "Naranja", a: ["naranjas"], k: 47, p: 150, u: "1 naranja" },
   { n: "Mandarina", a: ["mandarinas"], k: 53, p: 100, u: "1 mandarina" },
   { n: "Pera", a: ["peras"], k: 57, p: 160, u: "1 pera" },
+  { n: "Dátil", a: ["datiles", "datil comun", "datil chico", "datiles sin carozo", "datil seco", "datiles secos"], k: 282, p: 8, u: "1 dátil chico sin carozo (8 g · ~23 kcal · 5 g azúcar)" },
+  { n: "Dátil Medjool (grande)", a: ["medjool", "datil medjool", "datiles medjool", "datil grande", "datiles grandes"], k: 277, p: 24, u: "1 dátil grande sin carozo (24 g · ~66 kcal · 16 g azúcar)" },
   { n: "Uvas", a: ["uva"], k: 69, p: 100, u: "1 racimo chico" },
   { n: "Frutillas", a: ["frutilla", "fresas"], k: 33, p: 150, u: "1 taza" },
   { n: "Durazno", a: ["duraznos"], k: 39, p: 150, u: "1 durazno" },
