@@ -32,7 +32,7 @@ function uuid() {
 
 /* ══════════════════ auto-actualización ══════════════════ */
 // Si el servidor tiene una versión más nueva, limpia cachés y recarga solo.
-const APP_VERSION = 30;
+const APP_VERSION = 31;
 
 async function chequearActualizacion() {
   try {
@@ -166,10 +166,11 @@ function parsearEntrada(texto) {
   // Si el texto entero es el comienzo del nombre de un alimento, no se corta en pedazos.
   const entero = extraerCantidad(normalizar(texto));
   if (entero.query && entero.query.split(" ").filter(t => !RELLENO.has(t)).length >= 4) {
-    const idx = todosLosAlimentos().findIndex(a => normalizar(a.n).startsWith(entero.query));
+    const empiezaIgual = a => [a.n, ...(a.a || [])].some(x => normalizar(x).startsWith(entero.query));
+    const idx = todosLosAlimentos().findIndex(empiezaIgual);
     if (idx !== -1) {
       const candidatos = buscarCandidatos(entero.query);
-      const elegido = Math.max(0, candidatos.findIndex(c => normalizar(c.alimento.n).startsWith(entero.query)));
+      const elegido = Math.max(0, candidatos.findIndex(c => empiezaIgual(c.alimento)));
       return [{ original: entero.query, cantidad: entero.cantidad, query: entero.query, candidatos, elegido }];
     }
   }

@@ -79,6 +79,7 @@ const BASE_ALIMENTOS = [
   // ── Huevos y lácteos ──
   { n: "Huevo frito", a: ["huevos fritos"], k: 200, p: 55, u: "1 huevo" },
   { n: "Huevo duro", a: ["huevos duros", "huevo hervido"], k: 155, p: 55, u: "1 huevo" },
+  { n: "Huevo poché", a: ["huevo poche", "huevo poshe", "huevos poche", "huevo pochado", "huevo escalfado"], k: 143, p: 50, u: "1 huevo (~72 kcal)" },
   { n: "Huevo revuelto", a: ["huevos revueltos", "revuelto"], k: 170, p: 60, u: "1 huevo" },
   { n: "Tortilla de papa", a: ["tortilla"], k: 190, p: 200, u: "1 porción" },
   { n: "Queso port salut", a: ["queso", "queso cremoso"], k: 300, p: 30, u: "1 feta gruesa" },
@@ -104,6 +105,7 @@ const BASE_ALIMENTOS = [
   // ── Panificados y desayuno ──
   { n: "Pan francés / mignon", a: ["pan", "mignon", "flautita"], k: 270, p: 50, u: "1 mignon" },
   { n: "Pan lactal", a: ["pan de molde", "rebanada de pan"], k: 260, p: 26, u: "1 rebanada" },
+  { n: "Tostón con palta, queso crema y huevo poché", a: ["toston con palta queso crema y huevo poche", "toston con palta queso crema y huevo poshe", "toston con palta y huevo poche", "toston con palta y huevo", "toston de palta", "toston de palta y huevo", "toston con palta", "toston palta", "toston", "tostada de palta y huevo", "avocado toast"], k: 218, p: 220, u: "1 tostón (pan de campo grande 90 g + ½ palta chica + queso crema + 1 huevo · ~480 kcal · estimado)" },
   { n: "Tostada con manteca y mermelada", a: ["tostada", "tostadas"], k: 300, p: 40, u: "1 tostada armada" },
   { n: "Medialuna", a: ["medialunas", "media luna"], k: 390, p: 45, u: "1 medialuna" },
   { n: "Factura (promedio)", a: ["factura", "facturas", "bola de fraile", "vigilante"], k: 380, p: 55, u: "1 factura" },
